@@ -12,7 +12,7 @@ const Footer = () => {
               <Link to="/certificate" className="flex justify-center text-gray-100 lg:text-[1rem] cursor-pointer hover:text-[#8750f7]">  Certificates </Link>
               <Link to="/contactUs" className="flex justify-center text-gray-100 lg:text-[1rem] cursor-pointer hover:text-[#8750f7]">  Contact Us</Link>
             </div>
-            <div className="flex justify-center text-[#8750f7] py-5 text-[1.2rem] text-center font-semibold"> © 2024 All Rights Reserved by Parth Dave</div>
+            <div className="flex justify-center text-[#8750f7] py-3 text-[0.8rem] text-center font-semibold"> © 2026 All Rights Reserved by Parth Dave</div>
           </div>
           
       </div>

@@ -6,8 +6,12 @@ export default {
     "./node_modules/flowbite-react/lib/**/*.{js,ts,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        dancing: ['"Dancing Script"', 'cursive'],
+        nunito: ['"Nunito"', 'sans-serif'],
+      },
+    },
   },
   plugins: [require("flowbite/plugin")],
 }
-

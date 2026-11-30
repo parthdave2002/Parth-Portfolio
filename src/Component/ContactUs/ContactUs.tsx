@@ -56,7 +56,7 @@ const ContactUs = () => {
         initial={{ opacity: 0, y: -50 }} 
         animate={mounted ? { opacity: 1, y: 0 } : {}} 
         transition={{ duration: 0.8 }} 
-        className="bg-gradient-to-r from-indigo-500 via-purple-400 to-pink-400 text-transparent bg-clip-text text-5xl font-bold text-center mb-4"
+        className="bg-gradient-to-r from-indigo-500 via-purple-400 to-pink-400 text-transparent bg-clip-text text-5xl font-bold text-center mb-4 font-nunito"
       >
         Get In Touch
       </motion.h2>
@@ -90,8 +90,8 @@ const ContactUs = () => {
                   {item.icon}
                 </div>
               </div>
-              <h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3>
-              <p className="text-indigo-300 group-hover:text-indigo-200 font-medium transition duration-300">{item.value}</p>
+              <h3 className="text-xl font-semibold text-white mb-2 font-nunito">{item.title}</h3>
+              <p className="text-indigo-300 group-hover:text-indigo-200 font-medium transition duration-300 font-nunito">{item.value}</p>
             </motion.a>
           ))}
         </div>
@@ -111,9 +111,9 @@ const ContactUs = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center"
         >
-          <h3 className="text-2xl font-bold text-white mb-8">Connect With Me</h3>
+          <h3 className="text-2xl font-bold text-white mb-8 font-nunito">Connect With Me</h3>
           
-          <div className="flex justify-center gap-6 mb-12">
+          <div className="flex justify-center gap-6">
             {socialLinks.map((social, index) => (
               <motion.a
                 key={index}
@@ -131,21 +131,7 @@ const ContactUs = () => {
                 {social.icon}
               </motion.a>
             ))}
-          </div>
-
-          {/* CTA Button */}
-          <motion.a
-            href="mailto:daveparth2604@gmail.com"
-            initial={{ opacity: 0, y: 20 }}
-            animate={mounted ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.8 }}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="inline-flex items-center gap-3 bg-gradient-to-r from-indigo-500 to-purple-500 text-white font-semibold px-8 py-4 rounded-lg shadow-lg hover:shadow-xl hover:from-indigo-600 hover:to-purple-600 transition duration-300"
-          >
-            <FaEnvelope />
-            <span>Send Me an Email</span>
-          </motion.a>
+          </div> 
         </motion.div>
       </div>
     </div>

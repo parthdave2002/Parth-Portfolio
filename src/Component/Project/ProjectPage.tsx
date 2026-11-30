@@ -1,133 +1,6 @@
-// import { useEffect } from "react";
-// import { motion } from "framer-motion";
-
-// const Project = () => {
-
-//   useEffect(() =>{
-//     window.scrollTo({
-//       top: 0, // Subtract the offset value from the section's top position
-//       behavior: 'smooth',
-//     });
-//   },[])
-
-//   return (
-//     <>
-//       <div className="min-h-screen w-screen px-6 py-6 ">
-//         <div className="flex flex-col gap-y-6 ">
-//          <motion.h2
-//   initial={{ opacity: 0, y: -50 }}
-//   animate={{ opacity: 1, y: 0 }}
-//   transition={{ duration: 0.8 }}
-//   className="bg-gradient-to-r from-indigo-500 via-purple-400 to-pink-400 text-transparent bg-clip-text text-5xl font-bold pb-5 text-center"
-// >
-//   Projects
-// </motion.h2>
- 
-//           <div className="text-gray-100 flex flex-col gap-y-6">
-//             <div>
-//               <div className=" md:flex justify-between">
-//                 <div className="text-[1.2rem] md:text-[1.3rem] font-semibold"> Software Developer | CMARIX.   </div>
-//                 <div className="mt-2 md:mt-0"> Oct 2024 – Current </div>
-//               </div>
-//               <div className="md:flex gap-x-3 mt-2 md:mt-0"> <div className="text-[1rem]"> Skills and Tools : </div> React, Tailwindcss, Redux-toolkit, Gitlab </div>
-
-//               <div className="my-6 flex flex-col gap-y-2">
-//                 <div className="text-[1.2rem] font-bold"> Purple PRN : On-Demand Healthcare Shift Portal</div>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates to ensureseamless collaboration within the development team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Successfully integrated a dynamic menu WordPress. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Created list modules and given access that modules as per give access to that role. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Implemented API bindings for seamless communication with the server </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Proactively identified and resolved software bugs while providing ongoing support to the team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Conducted weekly client demonstrations to showcase newly developed features </div></li> </ul>
-//               </div>
-
-//               <div className="my-6 flex flex-col gap-y-2">
-//                 <div className="text-[1.2rem] font-bold"> Datebook AI : Online Dating Application </div>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates to ensureseamless collaboration within the development team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Successfully integrated a dynamic menu WordPress. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Created list modules and given access that modules as per give access to that role. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Implemented API bindings for seamless communication with the server </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Proactively identified and resolved software bugs while providing ongoing support to the team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Conducted weekly client demonstrations to showcase newly developed features </div></li> </ul>
-//               </div>
-//             </div>
-
-//             <div>
-//               <div className="md:flex justify-between">
-//                 <div className="text-[1.2rem] md:text-[1.3rem] font-semibold"> Software Developer | Agrovikas Agritech PVT LTD.   </div>
-//                 <div className="mt-2 md:mt-0"> May 2023 – Oct 2024 </div>
-//               </div>
-//               <div className="md:flex gap-x-3 mt-3 md:mt-0"> <div className="text-[1rem]"> Skills and Tools : </div> HTML, CSS, JavaScript, React, React-Bootstrap, React-Redux, Redux-Saga, Bit bucket, Jira </div>
-//               <div className="my-3 flex flex-col gap-y-2">
-//                 <div className="text-[1.2rem] font-bold"> CRM With Dialer :  </div>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates to ensureseamless collaboration within the development team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Successfully integrated a dynamic menu WordPress. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Created list modules and given access that modules as per give access to that role. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Implemented API bindings for seamless communication with the server </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Proactively identified and resolved software bugs while providing ongoing support to the team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Conducted weekly client demonstrations to showcase newly developed features </div></li> </ul>
-//               </div>
-//             </div>
-
-//             <div>
-//               <div className="md:flex justify-between">
-//                 <div className="text-[1.3rem] font-semibold"> Software Developer | Avanzar solution. </div>
-//                 <div> May 2022 – May 2023 </div>
-//               </div>
-//               <div className="md:flex gap-x-3 mt-3 md:mt-0"> <div className="text-[1rem]"> Skills and Tools : </div> HTML, CSS, JavaScript, React, React-Bootstrap, React-Redux, Redux-Saga, Bit bucket, Jira </div>
-//               <div className="my-6 flex flex-col gap-y-2">
-//                 <div className="text-[1.2rem] font-bold"> ETIMS :  </div>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates to ensureseamless collaboration within the development team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Successfully integrated a dynamic menu WordPress. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Created list modules and given access that modules as per give access to that role. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Implemented API bindings for seamless communication with the server </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Proactively identified and resolved software bugs while providing ongoing support to the team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Conducted weekly client demonstrations to showcase newly developed features </div></li> </ul>
-//               </div>
-
-//               <div className="my-6 flex flex-col gap-y-2">
-//                 <div className="text-[1.2rem] font-bold"> Karmabees : Online Dating Application </div>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates to ensureseamless collaboration within the development team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Successfully integrated a dynamic menu WordPress. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Created list modules and given access that modules as per give access to that role. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Implemented API bindings for seamless communication with the server </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Proactively identified and resolved software bugs while providing ongoing support to the team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'> <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Conducted weekly client demonstrations to showcase newly developed features </div></li> </ul>
-//               </div>
-//             </div>
-
-//             <div>
-//               <div className="flex justify-between">
-//                 <div className="text-[1.2rem] md:text-[1.3rem] font-semibold"> Freelancer </div>
-//               </div>
-//               <div className="md:flex gap-x-3 mt-3 md:mt-0"> <div className="text-[1rem]"> Skills and Tools : </div>  MERN </div>
-//               <div className="my-3 flex flex-col gap-y-2">
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates to ensureseamless collaboration within the development team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Successfully integrated a dynamic menu WordPress. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Created list modules and given access that modules as per give access to that role. </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Implemented API bindings for seamless communication with the server </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Proactively identified and resolved software bugs while providing ongoing support to the team </div></li> </ul>
-//                 <ul className='list-outside list-disc ml-6'>  <li className="text-indigo-500"><div className="self-center content-center text-left text-gray-100 text-[1rem] whitespace-pre-line text-wrap" >Conducted weekly client demonstrations to showcase newly developed features </div></li> </ul>
-//               </div>
-//             </div>
-//           </div>
-//         </div>
-//       </div>
-//     </>
-//   );
-// }
-
-// export default Project;
-
-
 import { useEffect } from "react";
 import { motion, Variants } from "framer-motion";
+import { FaCheck } from "react-icons/fa";
 
 const projectList = [
   {
@@ -147,7 +20,7 @@ const projectList = [
       },
       {
         name: "DateBook AI : Online Dating Application",
-         skills: ["React", "Typescript", "TailwindCSS", "Redux Toolkit", "Gitlab"],
+        skills: ["React", "Typescript", "TailwindCSS", "Redux Toolkit", "Gitlab"],
         points: [
           "Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates.",
           "Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript.",
@@ -160,7 +33,7 @@ const projectList = [
       },
       {
         name: "CRM With Dialer : customer relationship management system integrated with a calling solution",
-         skills: ["React", "TailwindCSS", "Typescript", "Redux-Saga", "Node" , "MongoDB", "Trello"],
+        skills: ["React", "TailwindCSS", "Typescript", "Redux-Saga", "Node", "MongoDB", "Trello"],
         points: [
           "Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates.",
           "Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript.",
@@ -173,7 +46,7 @@ const projectList = [
       },
       {
         name: "KarmBees : Motivational social platform",
-         skills: [ "HTML", "CSS", "Javascript", "React", "Redux-Saga", "Bit bucket", "Jira"],
+        skills: ["HTML", "CSS", "Javascript", "React", "Redux-Saga", "Bitbucket", "Jira"],
         points: [
           "Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates.",
           "Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript.",
@@ -186,7 +59,7 @@ const projectList = [
       },
       {
         name: "ETIMS : Employee Training Management System",
-         skills: ["HTML", "CSS", "Javascript", "React", "Redux-Saga", "Bit bucket", "Jira"],
+        skills: ["HTML", "CSS", "Javascript", "React", "Redux-Saga", "Bitbucket", "Jira"],
         points: [
           "Actively engaged in daily scrum meetings, sprint planning sessions, and progress updates.",
           "Designed and crafted an intuitive User Interface using React, HTML, Tailwind CSS, and JavaScript.",
@@ -202,85 +75,76 @@ const projectList = [
 ];
 
 const fadeInUp: Variants = {
-  hidden: { opacity: 0, y: 50 },
+  hidden: { opacity: 0, y: 30 },
   visible: (i = 1) => ({
     opacity: 1,
     y: 0,
-    transition: { delay: i * 0.2, duration: 0.6 },
+    transition: { delay: i * 0.1, duration: 0.5 },
   }),
 };
 
 const Project = () => {
-
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, []);
 
   return (
-    <div className="min-h-screen w-full px-4 py-12 flex flex-col gap-y-12 items-center">
+    <div className="bg-transparent w-full px-4 sm:px-6 py-12 flex flex-col items-center">
       <motion.h2
         initial={{ opacity: 0, y: -50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className="bg-gradient-to-r from-indigo-500 via-purple-400 to-pink-400 text-transparent bg-clip-text text-5xl font-bold pb-5"
+        className="bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 text-transparent bg-clip-text text-4xl sm:text-5xl font-bold pb-8 text-center font-nunito"
       >
         Projects
       </motion.h2>
 
-      {projectList.map((company, idx) => (
-        <motion.div
-          key={idx}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-          className="mb-12 w-full max-w-7xl"
-        >
-          {company.projects.map((project, pIdx) => (
+      <div className="w-full max-w-5xl flex flex-col gap-8">
+        {projectList.map((company) =>
+          company.projects.map((project, pIdx) => (
             <motion.div
               key={pIdx}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              className="mb-6"
+              viewport={{ once: true, amount: 0.15 }}
+              variants={fadeInUp}
+              className="bg-[#140b2a]/40 backdrop-blur-md border border-purple-500/20 hover:border-purple-500/40 rounded-2xl p-6 sm:p-8 shadow-xl hover:shadow-[0_0_25px_rgba(168,85,247,0.15)] transition-all duration-300"
             >
-              <div className="text-lg font-bold mb-2 text-white">{project.name}</div>
-              <div className="md:flex gap-x-3 mb-4 text-white">
-            <div className="font-medium">Skills and Tools:</div>
-            <div className="flex flex-wrap gap-2">
-              {project?.skills.map((skill, sIdx) => (
-                <motion.span
-                  key={sIdx}
-                  custom={sIdx}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true }}
-                  variants={fadeInUp}
-                  className="self-center text-md text-white"
-                >
-                  {skill}
-                </motion.span>
-              ))}
-            </div>
-          </div>
-              <ul className="list-disc list-inside space-y-1 ml-4">
-                {project.points.map((point, ptIdx) => (
-                  <motion.li
-                    key={ptIdx}
-                    custom={ptIdx}
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true }}
-                    variants={fadeInUp}
-                    className="text-gray-300 text-sm"
+              {/* Project Title */}
+              <h3 className="text-xl sm:text-2xl font-bold text-white font-nunito mb-4">
+                {project.name}
+              </h3>
+
+              {/* Skills Badges */}
+              <div className="flex flex-wrap items-center gap-2 mb-6">
+                <span className="text-sm font-semibold text-purple-300 mr-2">
+                  Skills &amp; Tools:
+                </span>
+                {project.skills.map((skill, sIdx) => (
+                  <span
+                    key={sIdx}
+                    className="text-xs sm:text-sm px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-200"
                   >
-                    {point}
-                  </motion.li>
+                    {skill}
+                  </span>
+                ))}
+              </div>
+
+              {/* Bullet Points */}
+              <ul className="space-y-3">
+                {project.points.map((point, ptIdx) => (
+                  <li key={ptIdx} className="flex items-start gap-3 text-gray-300 text-sm sm:text-base">
+                    <div className="p-1 rounded-full bg-purple-500/20 text-purple-400 mt-1 flex-shrink-0">
+                      <FaCheck className="text-xs" />
+                    </div>
+                    <span className="leading-relaxed">{point}</span>
+                  </li>
                 ))}
               </ul>
             </motion.div>
-          ))}
-        </motion.div>
-      ))}
+          ))
+        )}
+      </div>
     </div>
   );
 };

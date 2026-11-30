@@ -3,59 +3,69 @@ import Profile from "../../../public/My_photo.jpeg";
 import BlurText from "../common/blurtext";
 
 const Dashboard = () => {
-
   useEffect(() => {
     window.scrollTo({
-      top: 0, // Subtract the offset value from the section's top position
-      behavior: 'smooth',
+      top: 0,
+      behavior: "smooth",
     });
-  }, [])
+  }, []);
 
   return (
-    <>
-     <div className="w-screen  py-10 lg:py-[3rem] bg-[#0f0715] flex flex-col justify-around">
-          <div className="lg:flex justify-around px-6 py-10">
-            <div className="py-6 gap-y-3">
+    <div className="relative w-screen overflow-hidden min-h-screen text-white">
+      {/* Main Container */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-10 lg:py-20 flex flex-col lg:flex-row items-center justify-between gap-12">
+        {/* Left Column: Text Info */}
+        <div className="max-w-2xl space-y-4">
+          <h5 className="text-xl lg:text-lg text-gray-300 leading-tight font-nunito">
+            Hello, I’m{" "}
+            <span className="text-purple-400 font-medium">Parth Dave</span>.
+          </h5>
 
-                <div className="max-w-4xl">
-                  <BlurText
-                      text="Welcome to my Portfolio !!"
-                      delay={150}
-                      animateBy="words"
-                      direction="top"
-                      // onAnimationComplete={handleAnimationComplete}
-                      className="text-indigo-400 text-4xl lg:text-5xl font-bold text-gray-50 leading-tight mb-4"
-                    />
-                    
-                  <h1 className="text-4xl lg:text-5xl font-bold text-gray-50 leading-tight"> Hi — I’m <span className="text-indigo-400">Parth Dave</span>.<br/>  I design & build user-friendly websites. </h1>
-                    <BlurText
-                      text=" Web designer & developer from India with 3.5+ years of experience. I create responsive, accessible, and performance-focused websites that help businesses grow. "
-                      delay={200}
-                      animateBy="words"
-                      direction="top"
-                      // onAnimationComplete={handleAnimationComplete}
-                      className="mt-4 text-lg text-gray-200"
-                    />
+          <h1 className="text-4xl lg:text-6xl font-bold tracking-tight text-white leading-tight font-nunito">
+            I design & build <br className="hidden sm:inline" />
+            user-friendly websites.
+          </h1>
 
-                  {/* <div className="mt-6 flex gap-4">
-                    <a href="#projects" className="px-5 py-3 rounded-2xl bg-indigo-500 text-white font-medium shadow">  View Projects </a>
-                    <a href="#contact" className="px-5 py-3 rounded-2xl border border-indigo-500 text-indigo-200">  Let’s Talk  </a>
-                  </div> */}
-                </div>
-                {/* <div className="flex gap-x-4 mt-4">
-                    <a href="https://github.com/parthdave2002/Parth-Portfolio" className="border border-indigo-500 hover:bg-indigo-500 text-indigo-600 hover:text-gray-100 transition duration-150 ease-out hover:ease-in p-2 cursor-pointer rounded-full"> <FaGithub className="text-[1rem] transition duration-150 ease-out hover:ease-out text-indigo-600 hover:text-gray-100"/> </a>
-                    <a href="https://www.linkedin.com/in/parth-dave-791100228/" className="border border-indigo-500 hover:bg-indigo-500 text-indigo-600 hover:text-gray-100 transition duration-150 ease-out hover:ease-in p-2 cursor-pointer rounded-full"> <FaLinkedinIn className="text-[1rem] transition duration-150 ease-out hover:ease-out text-indigo-600 hover:text-gray-100"/> </a>
-                     <a href="https://www.instagram.com/daveparth2604?igsh=YnU4enV3ZGZjaGNv" className="border border-indigo-500 hover:bg-indigo-500 text-indigo-600 hover:text-gray-100 transition duration-150 ease-out hover:ease-in p-2 cursor-pointer rounded-full"> <FaInstagram className="text-[1rem] transition duration-150 ease-out hover:ease-out text-indigo-600 hover:text-gray-100"/> </a> 
-                </div> */}
+          <BlurText
+            text="Web designer & developer from India with 4+ years of experience. I create responsive, accessible, and performance-focused websites that help businesses grow."
+            delay={200}
+            animateBy="words"
+            direction="top"
+            className="mt-4 text-base lg:text-lg text-gray-400 leading-relaxed font-nunito"
+          />
+
+          <div className="mt-8 grid grid-cols-3 gap-4 ">
+            <div className="border border-purple-500/20 p-4 rounded-xl text-center backdrop-blur-md">
+              <h4 className="text-2xl font-bold ">4+</h4>
+              <p className="text-md text-gray-300 mt-1 font-nunito">Years Experience</p>
             </div>
-
-            <div className="flex justify-center">
-              <div> <img src={Profile} className="object-cover w-96 lg:w-[20rem]  lg:h-[20rem] border-2 border-indigo-800 hover:border-indigo-500 transform skew-y-3 hover:skew-y-0 delay-300 duration-700 ease-in-out rounded-[3rem] rotate-[5deg] hover:rotate-[0deg] shadow shadow-lg shadow-blue-500/40 p-1"  alt="profile photo" />  </div>
+            <div className="border border-purple-500/20 p-4 rounded-xl text-center backdrop-blur-md">
+              <h4 className="text-2xl font-bold ">10+</h4>
+              <p className="text-md text-gray-300 mt-1 font-nunito">Projects Built</p>
+            </div>
+            <div className="border border-purple-500/20 p-4 rounded-xl text-center backdrop-blur-md">
+              <h4 className="text-2xl font-bold ">100%</h4>
+              <p className="text-md text-gray-300 mt-1 font-nunito ">Client Satisfaction</p>
             </div>
           </div>
-     </div>
-    </>
+        </div>
+
+        {/* Right Column: Profile Image with Glow */}
+        <div className="relative flex justify-center items-center">
+          {/* Subtle Backlight Glow for Profile */}
+          <div className="absolute inset-0 bg-purple-500/30 rounded-[3rem] blur-2xl transform rotate-[5deg] scale-95" />
+
+          <div className="relative z-10">
+            <img
+              src={Profile}
+              className="object-cover w-80 h-80 lg:w-96 lg:h-96 border-2 border-purple-500/50 hover:border-purple-400 transform skew-y-3 hover:skew-y-0 delay-150 duration-500 ease-in-out rounded-[3rem] rotate-[5deg] hover:rotate-[0deg] shadow-[0_0_30px_rgba(168,85,247,0.3)] p-1 bg-purple-950/40"
+              alt="Parth Dave Profile Photo"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
   );
-}
+};
 
 export default Dashboard;
